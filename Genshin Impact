@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Genshin Daily Helper</title>
+  <style>
+    body {
+      font-family: Arial;
+      text-align: center;
+      background: #0f172a;
+      color: white;
+      margin-top: 80px;
+    }
+    button {
+      padding: 12px 20px;
+      font-size: 16px;
+      margin: 10px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      background: #38bdf8;
+      color: black;
+    }
+    .box {
+      margin-top: 20px;
+      font-size: 18px;
+    }
+  </style>
+</head>
+<body>
+
+<h1>🌊 Genshin Daily Helper</h1>
+
+<button onclick="resin()">Check Resin Tip</button>
+<button onclick="quote()">Get Motivation</button>
+
+<div class="box" id="output"></div>
+
+<script>
+function resin() {
+  const tips = [
+    "Spend resin on artifacts today 🔥",
+    "Boss farming day 💀",
+    "Talent books > everything 📚",
+    "Don't let resin cap 😭",
+    "Farm Mora, you’re broke 💸"
+  ];
+  document.getElementById("output").innerText =
+    tips[Math.floor(Math.random() * tips.length)];
+}
+
+function quote() {
+  const quotes = [
+    "You will win your 50/50.",
+    "Stay strong, primos will come.",
+    "Your next pull is guaranteed 🔥",
+    "Grinding today = flex tomorrow",
+    "You are not unlucky, just early."
+  ];
+  document.getElementById("output").innerText =
+    quotes[Math.floor(Math.random() * quotes.length)];
+}
+</script>
+
+</body>
+</html>
